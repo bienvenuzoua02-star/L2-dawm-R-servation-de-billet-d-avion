@@ -1,0 +1,6 @@
+{
+  "name": "Air Royal du Tchad",
+  "description": "Application de gestion d'achat de billets et de réservation de vols intérieurs au Tchad pour Air Royal du Tchad (6 aéroports principaux et 25 aérodromes tchadiens).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
